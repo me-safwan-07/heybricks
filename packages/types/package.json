@@ -1,0 +1,19 @@
+{
+  "name": "@heybricks/types",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./*": "./*.ts"
+  },
+  "sideEffects": false,
+   "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf node_modules .turbo"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "workspace:*",
+    "eslint": "10.9.1"
+  }
+}
